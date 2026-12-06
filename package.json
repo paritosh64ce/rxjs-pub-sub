@@ -63,7 +63,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.0.0",
     "ng-packagr": "^16.2.3",
-    "nx": "16.7.4",
+    "nx": "22.7.10",
     "prettier": "^2.6.2",
     "puppeteer": "^22.15.0",
     "ts-jest": "^29.0.5",
